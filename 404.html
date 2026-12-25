@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>페이지를 찾을 수 없어요 — 고만사</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f5f5f7">
+<link rel="icon" type="image/svg+xml" href="/gomansa/favicon.svg">
+<style>
+  :root {
+    --bg: #f5f5f7;
+    --surface: #ffffff;
+    --border: rgba(0, 0, 0, 0.08);
+    --text: #1d1d1f;
+    --muted: #6e6e73;
+    --accent: #0071e3;
+    --red: #dc2626;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px calc(32px + env(safe-area-inset-bottom));
+    background:
+      radial-gradient(900px 420px at 50% -140px, rgba(0, 113, 227, 0.10), rgba(0, 113, 227, 0) 70%),
+      var(--bg);
+    color: var(--text);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .card {
+    width: 100%;
+    max-width: 420px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 36px 26px 28px;
+    text-align: center;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 24px 60px -32px rgba(0, 0, 0, 0.18);
+  }
+  .mark { width: 76px; height: 76px; margin: 0 auto 18px; display: block; }
+  h1 { margin: 0 0 8px; font-size: 22px; font-weight: 800; letter-spacing: -0.03em; }
+  p { margin: 0 0 22px; font-size: 14.5px; line-height: 1.6; color: var(--muted); }
+  .home {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 14px;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  .home:active { transform: scale(0.985); }
+  .home:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .foot { margin-top: 16px; font-size: 12.5px; color: var(--muted); }
+  .foot a { color: var(--muted); }
+</style>
+</head>
+<body>
+  <main class="card">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+      <polygon points="9.83,22.82 22.82,9.83 41.18,9.83 54.17,22.82 54.17,41.18 41.18,54.17 22.82,54.17 9.83,41.18" fill="#dc2626" stroke="#dc2626" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="11.6,23.35 23.35,11.6 40.65,11.6 52.4,23.35 52.4,40.65 40.65,52.4 23.35,52.4 11.6,40.65" fill="none" stroke="#ffffff" stroke-opacity=".9" stroke-width="1.5" stroke-linejoin="round"/>
+      <text x="32" y="37" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', Arial, sans-serif" font-size="14" font-weight="900" fill="#ffffff">STOP</text>
+    </svg>
+    <h1>페이지를 찾을 수 없어요</h1>
+    <p>주소가 잘못 입력됐거나 옮겨진 페이지예요.<br>충동구매 브레이크는 이 주소에 그대로 있어요.</p>
+    <a class="home" href="/gomansa/">고만사 홈으로 가기 →</a>
+    <p class="foot">다른 무료 툴 · <a href="https://guardpix.pages.dev/" target="_blank" rel="noopener">GuardPix(사진 모자이크·위치정보 삭제)</a></p>
+  </main>
+</body>
+</html>

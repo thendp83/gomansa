@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>고만사 — 충동구매 브레이크</title>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="#ffffff" stroke="#e5e5ea" stroke-width="2"/>
+  <polygon points="9.83,22.82 22.82,9.83 41.18,9.83 54.17,22.82 54.17,41.18 41.18,54.17 22.82,54.17 9.83,41.18" fill="#dc2626" stroke="#dc2626" stroke-width="4" stroke-linejoin="round"/>
+  <polygon points="11.6,23.35 23.35,11.6 40.65,11.6 52.4,23.35 52.4,40.65 40.65,52.4 23.35,52.4 11.6,40.65" fill="none" stroke="#ffffff" stroke-opacity=".9" stroke-width="1.5" stroke-linejoin="round"/>
+  <text x="32" y="37" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', Arial, sans-serif" font-size="14" font-weight="900" letter-spacing=".1" fill="#ffffff">STOP</text>
+</svg>

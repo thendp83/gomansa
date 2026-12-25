@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://thendp83.github.io/gomansa/sitemap.xml
